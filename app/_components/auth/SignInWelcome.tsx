@@ -1,4 +1,5 @@
 import { Orbit } from "lucide-react";
+import { SignInButton } from "@clerk/nextjs";
 
 export const SignInWelcome = () => (
   <main className="grid min-h-dvh place-items-center bg-[#091414] px-6 text-center">

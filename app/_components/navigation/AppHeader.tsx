@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Image as ImageIcon, MessageSquare, Orbit } from "lucide-react";
+import { UserButton } from "@clerk/nextjs";
 
 const links = [
   { href: "/", label: "Chat", icon: MessageSquare },
