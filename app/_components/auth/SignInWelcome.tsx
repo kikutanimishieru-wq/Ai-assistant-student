@@ -12,7 +12,7 @@ export const SignInWelcome = () => (
       <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">Welcome to AI Assistant</h1>
       <p className="mt-4 leading-7 text-zinc-300">Sign in to chat with your AI assistant and create images.</p>
 
-      <div className="mt-8 flex flex-wrap items-center justify-center gap-4">auth buttons end bichigdene</div>
+      <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
         <SignInButton>
             <button className="">Sign In</button>
         </SignInButton>
@@ -21,7 +21,7 @@ export const SignInWelcome = () => (
         <SignUpButton>
             <button className="">Sign Up</button>
         </SignUpButton>
-    
+    </div>
     </section>
   </main>
 );
