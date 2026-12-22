@@ -18,6 +18,7 @@ export const PromptInput = ({ mode }: PromptInputProps) => {
         <label className="sr-only" htmlFor={`${mode}-draft`}>
           {mode === "image" ? "Image description" : "Message draft"}
         </label>
+
         <Textarea
           id={`${mode}-draft`}
           className="min-h-20 max-h-48 resize-none border-0 bg-transparent px-2 py-2 text-zinc-100 shadow-none placeholder:text-zinc-500 focus-visible:ring-0"
